@@ -1,0 +1,8 @@
+*.jpg
+*.jpeg
+*.png
+*.zip
+MQTT/.vscode-ctags
+Python/Notify/
+Python/OpenCV/
+Python/logic
